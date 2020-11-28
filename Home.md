@@ -30,6 +30,12 @@ Initial test of the import seems to indicate that a table name represented in no
 
 A to-do for the project is to transform these consistently. In the mean time, you may need to transform table names ahead of time or avoid trying to import these. 
 
+## Supported Games
+
+The Open Hand History specifications seem to indicate support for Stud games, but there are specifics in the documentation that seem to indicate that is not the case. Primarily, there is a requirement that there is always a Showdown round with an ID of 4. This does not match a 7-card stud game sequencing. 
+
+The import has been tested only with Hold 'Em. It should also work with Omaha and  split pot Omaha Hi-Lo. 
+
 # External Configuration
 
 Although the python script is completely self-contained, it will look for an INI file for configurable options (most importantly the default hero name and the timezone and currency for games).
