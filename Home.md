@@ -18,14 +18,14 @@ The Python script convertMavensHH.py takes a number of input files and produces 
 
 # Warnings
 
-##Important Configuration
+## Important Configuration
 It is important to specify a "hero" player name when converting the hand history. You can specify this on the command line with the -p switch, or list this in the external configuration file.
 
 PokerTracker also wants to sequence by time, so be sure to understand the local time used in your hand history and specify the timezone for proper transformation to UTC time. Again do this on the command line with the -t switch or specify in the configuration file.
 
 Finally currency is by default play money PPC. You will want to specify a currency if using PokerTracker to harmonize various currencies. Use a three letter currency abbreviation (like USD or GBP). Specify with the -c switch on the command line or specify in the configuration file.
 
-##ASCII Table Names
+## ASCII Table Names
 Initial test of the import seems to indicate that a table name represented in non-ASCII characters will result in import issues in PT4. 
 
 A to-do for the project is to transform these consistently. In the mean time, you may need to transform table names ahead of time or avoid trying to import these. 
@@ -45,7 +45,7 @@ The input should be one or more text files holding hand history information from
 
 The conversion script will read the named files listed on the command line when executing the script. It will look for duplicate hand history and only list them once in output (so if you save a file at one point in the evening, and then save to another file later, just import both files and the script should avoid duplication).
 
-##Output
+## Output
 As recommended by Poker Tracker, hand histories are separated by table and exported as text files. Each hand is represented as a separate line in JSON format, with a blank line separator in between hands.  
 
 Therefore there will be one output file for each separate table found in imported hand history files. 
