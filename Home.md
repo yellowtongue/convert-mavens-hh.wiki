@@ -16,6 +16,20 @@ The Python script convertMavensHH.py takes a number of input files and produces 
 
 `usage: convertMavensHH.py [-h] [-c CURRENCY] [-i] [-p PLAYER] [-t TIMEZONE] [file [file ...]]`
 
+# Warnings
+
+##Important Configuration
+It is important to specify a "hero" player name when converting the hand history. You can specify this on the command line with the -p switch, or list this in the external configuration file.
+
+PokerTracker also wants to sequence by time, so be sure to understand the local time used in your hand history and specify the timezone for proper transformation to UTC time. Again do this on the command line with the -t switch or specify in the configuration file.
+
+Finally currency is by default play money PPC. You will want to specify a currency if using PokerTracker to harmonize various currencies. Use a three letter currency abbreviation (like USD or GBP). Specify with the -c switch on the command line or specify in the configuration file.
+
+##ASCII Table Names
+Initial test of the import seems to indicate that a table name represented in non-ASCII characters will result in import issues in PT4. 
+
+A to-do for the project is to transform these consistently. In the mean time, you may need to transform table names ahead of time or avoid trying to import these. 
+
 # External Configuration
 
 Although the python script is completely self-contained, it will look for an INI file for configurable options (most importantly the default hero name and the timezone and currency for games).
