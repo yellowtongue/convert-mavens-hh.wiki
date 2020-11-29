@@ -34,7 +34,14 @@ A to-do for the project is to transform these consistently. In the mean time, yo
 
 The Open Hand History specifications seem to indicate support for Stud games, but there are specifics in the documentation that seem to indicate that is not the case. Primarily, there is a requirement that there is always a Showdown round with an ID of 4. This does not match a 7-card stud game sequencing. 
 
-The import has been tested only with Hold 'Em. It should also work with Omaha and  split pot Omaha Hi-Lo. 
+The import has been tested only with Hold 'Em. It should also work with Omaha and  split pot Omaha Hi-Lo.
+
+## Testing
+
+This has been tested with the following software:
+
+* Poker Mavens 6.25, 6.26, 6.27
+* Poker Tracker 4.15.26 
 
 # External Configuration
 
