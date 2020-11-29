@@ -41,7 +41,7 @@ The import has been tested only with Hold 'Em. It should also work with Omaha an
 This has been tested with the following software:
 
 * Poker Mavens 6.25, 6.26, 6.27
-* Poker Tracker 4.15.26 
+* PokerTracker 4.15.26 
 
 # External Configuration
 
